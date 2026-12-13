@@ -1,0 +1,52 @@
+{
+ "p1_toxic": {
+  "start": 3.51,
+  "end": 7.65,
+  "aligned": true
+ },
+ "p2_kerwin": {
+  "start": 0.0,
+  "end": 4.17,
+  "aligned": true
+ },
+ "p2_easy": {
+  "start": 4.39,
+  "end": 7.8,
+  "aligned": true
+ },
+ "p3_pole": {
+  "start": 0.0,
+  "end": 6.96,
+  "aligned": true
+ },
+ "p5_power": {
+  "start": 4.1,
+  "end": 9.54,
+  "aligned": true
+ },
+ "p5_rehearse": {
+  "start": 5.4,
+  "end": 12.81,
+  "aligned": true
+ },
+ "p5_stood": {
+  "start": 7.0,
+  "end": 10.07,
+  "aligned": true
+ },
+ "p5_toilet": {
+  "start": 3.49,
+  "end": 9.47,
+  "aligned": true
+ },
+ "p5_exercise": {
+  "start": 2.2,
+  "end": 7.07,
+  "aligned": true
+ },
+ "p6_docking": {
+  "start": 3.42,
+  "end": 9.95,
+  "aligned": true
+ }
+}

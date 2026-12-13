@@ -1,0 +1,970 @@
+{
+"cut": 45.43,
+"parts": [
+44.922517,
+106.900181,
+131.304807,
+11.548163,
+208.242902,
+137.538277
+],
+"offsets": [
+0,
+45.922517,
+153.822698,
+286.12750500000004,
+298.67566800000003,
+507.99857000000003
+],
+"vo_end": 650.34,
+"sentences": [
+{
+"part": 1,
+"start": 0.0,
+"end": 1.51,
+"text": "May 1973."
+},
+{
+"part": 1,
+"start": 2.04,
+"end": 4.33,
+"text": "America's first space station is in orbit."
+},
+{
+"part": 1,
+"start": 4.73,
+"end": 5.68,
+"text": "And it's broken."
+},
+{
+"part": 1,
+"start": 7.09,
+"end": 11.9,
+"text": "During the launch, a shield tore away and took one of its two main solar panels with it."
+},
+{
+"part": 1,
+"start": 12.35,
+"end": 15.26,
+"text": "The other panel is jammed, tangled up in the wreckage."
+},
+{
+"part": 1,
+"start": 16.39,
+"end": 19.45,
+"text": "Without that shield, the station is baking in the Sun."
+},
+{
+"part": 1,
+"start": 19.97,
+"end": 23.88,
+"text": "As it heats up, toxic gases could be leaking into the air inside."
+},
+{
+"part": 1,
+"start": 24.29,
+"end": 26.07,
+"text": "NASA has one option left."
+},
+{
+"part": 1,
+"start": 26.44,
+"end": 32.3,
+"text": "Send three men up to fix it, by hand, using repairs that were still being invented while they trained."
+},
+{
+"part": 1,
+"start": 33.24,
+"end": 38.46,
+"text": "And the man in charge is the same one who won a five-hundred-dollar bet with his first words on the Moon."
+},
+{
+"part": 1,
+"start": 39.51,
+"end": 41.78,
+"text": "May 25th, 1973."
+},
+{
+"part": 1,
+"start": 42.28,
+"end": 44.65,
+"text": "This is what it was like inside Skylab 2."
+},
+{
+"part": 2,
+"start": 50.72,
+"end": 59.42,
+"text": "Skylab was launched on May 14th, 1973, on top of a modified Saturn V, the same kind of rocket that sent Apollo to the Moon."
+},
+{
+"part": 2,
+"start": 59.97,
+"end": 61.16,
+"text": "Nobody was on board."
+},
+{
+"part": 2,
+"start": 61.65,
+"end": 64.49,
+"text": "The first crew was supposed to follow the very next day."
+},
+{
+"part": 2,
+"start": 65.69,
+"end": 69.67,
+"text": "Instead, they waited ten days, while NASA worked out how to save it."
+},
+{
+"part": 2,
+"start": 70.53,
+"end": 78.49,
+"text": "From the ground, controllers flushed the air out of the station with pure nitrogen, four times, before refilling it with air the crew could breathe."
+},
+{
+"part": 2,
+"start": 78.99,
+"end": 83.79,
+"text": "And America's secret spy satellite agency was called in to photograph the damage from orbit."
+},
+{
+"part": 2,
+"start": 84.6,
+"end": 87.15,
+"text": "The commander was Pete Conrad, forty-two."
+},
+{
+"part": 2,
+"start": 87.39,
+"end": 89.62,
+"text": "You met him last episode, walking on the Moon."
+},
+{
+"part": 2,
+"start": 90.13,
+"end": 92.57,
+"text": "This would be his fourth and last spaceflight."
+},
+{
+"part": 2,
+"start": 93.78,
+"end": 98.02,
+"text": "The science pilot was Joe Kerwin, forty-one, a Navy flight surgeon."
+},
+{
+"part": 2,
+"start": 98.65,
+"end": 103.1,
+"text": "NASA put a doctor on board to better understand what spaceflight does to the human body."
+},
+{
+"part": 2,
+"start": 103.58,
+"end": 106.4,
+"text": "That made Kerwin America's first doctor in space."
+},
+{
+"part": 2,
+"start": 106.86,
+"end": 112.15,
+"text": "The very first was Soviet: Boris Yegorov, on Voskhod 1, back in Episode 1."
+},
+{
+"part": 2,
+"start": 113.28,
+"end": 118.09,
+"text": "The pilot was Paul Weitz, forty, a Navy aviator, on his first spaceflight."
+},
+{
+"part": 2,
+"start": 119.01,
+"end": 122.1,
+"text": "Just like on Apollo 12, it was an all-Navy crew."
+},
+{
+"part": 2,
+"start": 122.34,
+"end": 124.78,
+"text": "Officially, this mission was Skylab 2."
+},
+{
+"part": 2,
+"start": 125.15,
+"end": 128.13,
+"text": "The station's own launch is sometimes called Skylab 1."
+},
+{
+"part": 2,
+"start": 128.47,
+"end": 134.03,
+"text": "But thanks to a management mix-up at NASA, the crew's patch says Skylab I."
+},
+{
+"part": 2,
+"start": 134.41,
+"end": 137.99,
+"text": "The first crew, on the second mission, with a patch that says one."
+},
+{
+"part": 2,
+"start": 138.63,
+"end": 142.13,
+"text": "Compared with the numbering, fixing the station would be the easy part."
+},
+{
+"part": 2,
+"start": 143.28,
+"end": 147.64,
+"text": "On May 25th, they finally launched, on a Saturn IB rocket."
+},
+{
+"part": 2,
+"start": 148.02,
+"end": 151.46,
+"text": "It was the first Saturn IB launch in almost five years."
+},
+{
+"part": 2,
+"start": 152.2,
+"end": 155.88,
+"text": "Would you have volunteered to fly up to a broken, overheating space station?"
+},
+{
+"part": 2,
+"start": 156.29,
+"end": 157.36,
+"text": "Tell me in the comments."
+},
+{
+"part": 3,
+"start": 158.62,
+"end": 159.27,
+"text": "Number one."
+},
+{
+"part": 3,
+"start": 159.77,
+"end": 161.91,
+"text": "Your station was broken before you got there."
+},
+{
+"part": 3,
+"start": 163.21,
+"end": 169.0,
+"text": "When they reached Skylab, Conrad flew all the way around it, so the crew could see the damage for themselves."
+},
+{
+"part": 3,
+"start": 170.02,
+"end": 171.27,
+"text": "The shield was gone."
+},
+{
+"part": 3,
+"start": 171.64,
+"end": 173.21,
+"text": "One solar panel was gone."
+},
+{
+"part": 3,
+"start": 173.57,
+"end": 178.48,
+"text": "The other was pinned down by debris from the shield, so the station was badly short of power."
+},
+{
+"part": 3,
+"start": 178.8,
+"end": 182.24,
+"text": "And the heat inside was putting its food and its film at risk."
+},
+{
+"part": 3,
+"start": 183.67,
+"end": 184.29,
+"text": "Number two."
+},
+{
+"part": 3,
+"start": 184.78,
+"end": 186.72,
+"text": "You tried to fix it with a hooked pole."
+},
+{
+"part": 3,
+"start": 187.59,
+"end": 193.4,
+"text": "At one point they even soft-docked with the station, just so they could eat without having to keep flying alongside it."
+},
+{
+"part": 3,
+"start": 193.41,
+"end": 200.56,
+"text": "Paul Weitz opened the hatch, leaned out, and tried to pull the jammed solar panel free using a ten-foot pole with a hook on the end."
+},
+{
+"part": 3,
+"start": 201.23,
+"end": 202.98,
+"text": "Joe Kerwin held onto his legs."
+},
+{
+"part": 3,
+"start": 203.79,
+"end": 209.86,
+"text": "A brand-new space station, and the repair plan was a man with a pole, held by the legs by a doctor."
+},
+{
+"part": 3,
+"start": 210.58,
+"end": 212.3,
+"text": "After forty minutes, they gave up."
+},
+{
+"part": 3,
+"start": 212.66,
+"end": 217.15,
+"text": "It hadn't worked, and it had used up a lot of Skylab's nitrogen fuel for maneuvering."
+},
+{
+"part": 3,
+"start": 218.12,
+"end": 218.89,
+"text": "Number three."
+},
+{
+"part": 3,
+"start": 219.23,
+"end": 220.49,
+"text": "You couldn't even dock."
+},
+{
+"part": 3,
+"start": 221.1,
+"end": 222.97,
+"text": "Now they had to dock for real."
+},
+{
+"part": 3,
+"start": 222.98,
+"end": 226.93,
+"text": "But the latches that were supposed to lock the two spacecraft together wouldn't catch."
+},
+{
+"part": 3,
+"start": 227.88,
+"end": 228.79,
+"text": "They tried again."
+},
+{
+"part": 3,
+"start": 229.07,
+"end": 229.73,
+"text": "And again."
+},
+{
+"part": 3,
+"start": 230.23,
+"end": 231.79,
+"text": "Eight times, it failed."
+},
+{
+"part": 3,
+"start": 232.57,
+"end": 237.58,
+"text": "So they put their pressure suits back on, took part of the docking probe apart, and tried again."
+},
+{
+"part": 3,
+"start": 238.08,
+"end": 239.41,
+"text": "This time, it worked."
+},
+{
+"part": 3,
+"start": 240.02,
+"end": 243.8,
+"text": "By the time they were locked on, more than a day had passed since launch."
+},
+{
+"part": 3,
+"start": 244.78,
+"end": 245.56,
+"text": "Number four."
+},
+{
+"part": 3,
+"start": 245.97,
+"end": 248.44,
+"text": "You put up a parasol, from the inside."
+},
+{
+"part": 3,
+"start": 249.14,
+"end": 252.61,
+"text": "Before they could fix anything else, they had to cool the station down."
+},
+{
+"part": 3,
+"start": 252.84,
+"end": 258.09,
+"text": "The answer came from an engineer named Jack Kinzler, known at NASA as \"Mr. Fix It\"."
+},
+{
+"part": 3,
+"start": 258.59,
+"end": 261.33,
+"text": "He designed a sunshade that folded up like an umbrella."
+},
+{
+"part": 3,
+"start": 262.32,
+"end": 270.76,
+"text": "Once they were inside, the crew pushed it out through a small scientific airlock, an opening in the wall meant for experiments, and opened it up outside."
+},
+{
+"part": 3,
+"start": 271.7,
+"end": 272.39,
+"text": "It worked."
+},
+{
+"part": 3,
+"start": 272.75,
+"end": 275.6,
+"text": "The temperature inside dropped to levels they could live with."
+},
+{
+"part": 3,
+"start": 276.15,
+"end": 279.21,
+"text": "Kinzler was awarded the NASA Distinguished Service Medal."
+},
+{
+"part": 3,
+"start": 280.03,
+"end": 284.74,
+"text": "America's first space station had been saved by the world's most expensive beach umbrella."
+},
+{
+"part": 3,
+"start": 285.48,
+"end": 287.24,
+"text": "But the job was only half done."
+},
+{
+"part": 3,
+"start": 287.6,
+"end": 289.91,
+"text": "The station still didn't have enough power."
+},
+{
+"part": 4,
+"start": 290.93,
+"end": 297.99,
+"text": "Hey guys, if you enjoyed the video so far don't forget to like, comment and share the video so more like minded people find this video."
+},
+{
+"part": 4,
+"start": 298.33,
+"end": 299.82,
+"text": "And don't forget about subscribing."
+},
+{
+"part": 4,
+"start": 300.36,
+"end": 302.47,
+"text": "Well continuing with the rest of the video."
+},
+{
+"part": 5,
+"start": 303.48,
+"end": 304.2,
+"text": "Number five."
+},
+{
+"part": 5,
+"start": 304.62,
+"end": 306.33,
+"text": "You got flung off the station."
+},
+{
+"part": 5,
+"start": 307.41,
+"end": 313.01,
+"text": "Without power from that jammed solar panel, the next two crews wouldn't be able to do their main experiments."
+},
+{
+"part": 5,
+"start": 313.39,
+"end": 317.58,
+"text": "So on June 7th, Pete Conrad and Joe Kerwin went outside to free it."
+},
+{
+"part": 5,
+"start": 318.63,
+"end": 326.2,
+"text": "Back on the ground, their backup commander, Rusty Schweickart, had rehearsed it in a huge water tank at NASA's Marshall Space Flight Center."
+},
+{
+"part": 5,
+"start": 326.95,
+"end": 332.73,
+"text": "When the panel finally broke loose, it swung open so suddenly that it threw both men off the station."
+},
+{
+"part": 5,
+"start": 333.13,
+"end": 334.47,
+"text": "Their safety tethers held."
+},
+{
+"part": 5,
+"start": 334.72,
+"end": 338.56,
+"text": "They made their way back, got their nerves under control, and finished the job."
+},
+{
+"part": 5,
+"start": 339.02,
+"end": 342.15,
+"text": "The spacewalk lasted three hours and twenty-five minutes."
+},
+{
+"part": 5,
+"start": 342.92,
+"end": 345.88,
+"text": "Conrad had freed the panel by sheer brute force."
+},
+{
+"part": 5,
+"start": 346.15,
+"end": 347.78,
+"text": "He was particularly proud of that."
+},
+{
+"part": 5,
+"start": 348.91,
+"end": 349.68,
+"text": "Number six."
+},
+{
+"part": 5,
+"start": 350.09,
+"end": 352.14,
+"text": "A shower took two and a half hours."
+},
+{
+"part": 5,
+"start": 352.88,
+"end": 356.83,
+"text": "Skylab had a shower, and Paul Weitz was the first astronaut to use it."
+},
+{
+"part": 5,
+"start": 357.35,
+"end": 359.69,
+"text": "Each shower used about six pints of water."
+},
+{
+"part": 5,
+"start": 360.03,
+"end": 364.75,
+"text": "Setting it up, washing, and getting rid of the water afterwards took about two and a half hours."
+},
+{
+"part": 5,
+"start": 365.06,
+"end": 369.45,
+"text": "Drying off in weightlessness was hard, and the leftover water had to be vacuumed up."
+},
+{
+"part": 5,
+"start": 370.26,
+"end": 375.82,
+"text": "Weitz's review: \"It took a fair amount longer to use than you might expect, but you come out smelling good.\""
+},
+{
+"part": 5,
+"start": 376.51,
+"end": 378.46,
+"text": "The first crew showered once a week."
+},
+{
+"part": 5,
+"start": 378.78,
+"end": 381.68,
+"text": "Skylab started out with four hundred and twenty towels."
+},
+{
+"part": 5,
+"start": 382.42,
+"end": 383.14,
+"text": "Number seven."
+},
+{
+"part": 5,
+"start": 383.56,
+"end": 385.64,
+"text": "Even putting on your socks was a workout."
+},
+{
+"part": 5,
+"start": 386.23,
+"end": 391.43,
+"text": "In weightlessness, bending over to put on your socks or tie your shoelaces strained your stomach muscles."
+},
+{
+"part": 5,
+"start": 391.68,
+"end": 392.57,
+"text": "So did sitting."
+},
+{
+"part": 5,
+"start": 392.79,
+"end": 395.73,
+"text": "That's why Skylab astronauts usually stood up to eat."
+},
+{
+"part": 5,
+"start": 396.86,
+"end": 401.49,
+"text": "The food was much better than on Apollo, but the crews said it was bland and repetitive."
+},
+{
+"part": 5,
+"start": 401.93,
+"end": 405.19,
+"text": "Forks, food containers and bits of food floated away."
+},
+{
+"part": 5,
+"start": 405.6,
+"end": 408.17,
+"text": "And gas in the drinking water caused flatulence."
+},
+{
+"part": 5,
+"start": 408.45,
+"end": 409.01,
+"text": "Again."
+},
+{
+"part": 5,
+"start": 409.69,
+"end": 411.72,
+"text": "The toilet, at least, got good reviews."
+},
+{
+"part": 5,
+"start": 412.12,
+"end": 416.68,
+"text": "It was small and noisy, but veterans who remembered the older systems complimented it."
+},
+{
+"part": 5,
+"start": 416.95,
+"end": 418.0,
+"text": "So did the rookies."
+},
+{
+"part": 5,
+"start": 418.86,
+"end": 420.36,
+"text": "Then there was the to-do list."
+},
+{
+"part": 5,
+"start": 420.8,
+"end": 424.23,
+"text": "Every day, Mission Control sent up instructions by teleprinter."
+},
+{
+"part": 5,
+"start": 424.62,
+"end": 426.94,
+"text": "Some of them were up to fifteen meters long."
+},
+{
+"part": 5,
+"start": 427.23,
+"end": 428.94,
+"text": "That's about fifty feet of homework."
+},
+{
+"part": 5,
+"start": 429.42,
+"end": 434.38,
+"text": "The day started at six a.m. and ended at ten at night, with time for exercise in between."
+},
+{
+"part": 5,
+"start": 434.85,
+"end": 438.45,
+"text": "Then each man slept in a sleeping bag, in his own small compartment."
+},
+{
+"part": 5,
+"start": 439.2,
+"end": 440.81,
+"text": "The crew looked after each other, too."
+},
+{
+"part": 5,
+"start": 441.24,
+"end": 443.21,
+"text": "Kerwin gave Conrad a dental exam."
+},
+{
+"part": 5,
+"start": 443.53,
+"end": 445.12,
+"text": "Conrad gave Weitz a haircut."
+},
+{
+"part": 5,
+"start": 445.72,
+"end": 448.08,
+"text": "In between the repairs, they still did science."
+},
+{
+"part": 5,
+"start": 448.42,
+"end": 456.16,
+"text": "They took about twenty-nine thousand frames of film of the Sun, and used the station's solar telescope to track two minutes of a large solar flare."
+},
+{
+"part": 5,
+"start": 456.34,
+"end": 462.16,
+"text": "For exercise, there was a bike, and you could even go jogging, running laps around the station's big water tank."
+},
+{
+"part": 5,
+"start": 462.62,
+"end": 467.67,
+"text": "To relax, there were darts, thirty-six books and music tapes the crew had picked themselves."
+},
+{
+"part": 5,
+"start": 468.06,
+"end": 471.92,
+"text": "But the favorite way to unwind was the window, and the view of the Earth."
+},
+{
+"part": 5,
+"start": 472.56,
+"end": 473.23,
+"text": "Number eight."
+},
+{
+"part": 5,
+"start": 473.61,
+"end": 475.07,
+"text": "You came home with a record."
+},
+{
+"part": 5,
+"start": 475.75,
+"end": 482.95,
+"text": "On June 22nd, the crew splashed down in the Pacific, about six miles from the recovery ship USS Ticonderoga."
+},
+{
+"part": 5,
+"start": 483.27,
+"end": 485.48,
+"text": "They had been in space for twenty-eight days."
+},
+{
+"part": 5,
+"start": 485.8,
+"end": 490.23,
+"text": "That doubled the American record, and it was the longest crewed spaceflight ever."
+},
+{
+"part": 5,
+"start": 490.69,
+"end": 494.1,
+"text": "Conrad now had more time in space than any other astronaut."
+},
+{
+"part": 5,
+"start": 494.69,
+"end": 498.91,
+"text": "And they were the first crew ever to live on a space station and come home safely."
+},
+{
+"part": 5,
+"start": 499.36,
+"end": 503.46,
+"text": "The only crew before them, on Soyuz 11, had died on the way back."
+},
+{
+"part": 5,
+"start": 504.05,
+"end": 510.03,
+"text": "Which would you rather have done: the spacewalk where you got thrown off the station, or the two-and-a-half-hour shower?"
+},
+{
+"part": 5,
+"start": 510.4,
+"end": 511.48,
+"text": "Tell me in the comments."
+},
+{
+"part": 6,
+"start": 512.8,
+"end": 516.07,
+"text": "Skylab 2 turned a broken station into a working one."
+},
+{
+"part": 6,
+"start": 516.58,
+"end": 523.23,
+"text": "Two more crews lived aboard after them, and in all, Skylab was occupied for a hundred and seventy-one days."
+},
+{
+"part": 6,
+"start": 524.49,
+"end": 532.1,
+"text": "Pete Conrad retired from NASA and the Navy at the end of 1973, and went into business, ending up at McDonnell Douglas."
+},
+{
+"part": 6,
+"start": 532.85,
+"end": 539.39,
+"text": "In 1978, President Jimmy Carter awarded him the Congressional Space Medal of Honor, for saving Skylab."
+},
+{
+"part": 6,
+"start": 540.08,
+"end": 542.89,
+"text": "He died in 1999, at sixty-nine."
+},
+{
+"part": 6,
+"start": 543.67,
+"end": 548.17,
+"text": "Joe Kerwin later ran NASA's space and life sciences at the Johnson Space Center."
+},
+{
+"part": 6,
+"start": 548.38,
+"end": 553.85,
+"text": "And he helped invent SAFER, a small jetpack astronauts wear on spacewalks in case they come loose."
+},
+{
+"part": 6,
+"start": 554.6,
+"end": 558.27,
+"text": "Considering he'd once been thrown off a space station, that seems fair."
+},
+{
+"part": 6,
+"start": 560.13,
+"end": 567.32,
+"text": "Paul Weitz flew again ten years later, in 1983, as commander of the very first flight of the Space Shuttle Challenger."
+},
+{
+"part": 6,
+"start": 567.95,
+"end": 570.58,
+"text": "He died in 2017, at eighty-five."
+},
+{
+"part": 6,
+"start": 572.28,
+"end": 573.51,
+"text": "And Skylab itself?"
+},
+{
+"part": 6,
+"start": 574.24,
+"end": 579.07,
+"text": "In July 1979, it fell back to Earth, and it was big news."
+},
+{
+"part": 6,
+"start": 579.3,
+"end": 583.07,
+"text": "People sold \"Skylab Repellent\", with a money-back guarantee."
+},
+{
+"part": 6,
+"start": 583.67,
+"end": 589.16,
+"text": "A San Francisco newspaper offered a ten-thousand-dollar prize for the first piece delivered to its offices."
+},
+{
+"part": 6,
+"start": 589.88,
+"end": 593.67,
+"text": "NASA aimed it at the ocean south-southeast of Cape Town, South Africa."
+},
+{
+"part": 6,
+"start": 594.14,
+"end": 599.77,
+"text": "But a four percent calculation error dropped the debris on Western Australia instead, east of Perth."
+},
+{
+"part": 6,
+"start": 600.36,
+"end": 604.71,
+"text": "The station broke up just ten miles above the Earth, much lower than expected."
+},
+{
+"part": 6,
+"start": 605.15,
+"end": 606.03,
+"text": "Nobody was hurt."
+},
+{
+"part": 6,
+"start": 607.34,
+"end": 613.28,
+"text": "The Shire of Esperance, in Western Australia, fined NASA four hundred Australian dollars for littering."
+},
+{
+"part": 6,
+"start": 613.48,
+"end": 619.05,
+"text": "Thirty years later, in 2009, a radio host's listeners raised the money and paid it."
+},
+{
+"part": 6,
+"start": 620.11,
+"end": 631.86,
+"text": "So: a shield torn off, a man with a pole, eight failed dockings, a beach umbrella, two astronauts thrown off a space station, and a four-hundred-dollar fine for littering."
+},
+{
+"part": 6,
+"start": 633.19,
+"end": 636.2,
+"text": "Next time: March 1966."
+},
+{
+"part": 6,
+"start": 636.63,
+"end": 643.33,
+"text": "Three years before the Moon landing, Neil Armstrong pulls off the first docking of two spacecraft in orbit, ever."
+},
+{
+"part": 6,
+"start": 643.88,
+"end": 646.05,
+"text": "Then his spacecraft starts to spin."
+},
+{
+"part": 6,
+"start": 647.02,
+"end": 648.47,
+"text": "Subscribe so you don't miss it."
+},
+{
+"part": 6,
+"start": 648.84,
+"end": 650.33,
+"text": "I'll see you on the next mission."
+}
+]
+}

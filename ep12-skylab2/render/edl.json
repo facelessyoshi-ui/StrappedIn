@@ -1,0 +1,1626 @@
+{
+ "segs": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "dur": 2.04,
+   "ons": "MAY 1973",
+   "vis": "The Skylab Saturn V lifts off",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 100.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 2,
+   "start": 2.04,
+   "dur": 2.69,
+   "ons": "SKYLAB \u00b7 AMERICA'S FIRST SPACE STATION",
+   "vis": "Skylab in orbit over the Earth",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 20.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 3,
+   "start": 4.73,
+   "dur": 2.36,
+   "ons": "BROKEN",
+   "vis": "The damaged station from Skylab 2's fly-around, push-in",
+   "kind": "photo",
+   "id": "sl2-04-248",
+   "tag": "NASA PHOTO \u00b7 SL2-04-248"
+  },
+  {
+   "n": 4,
+   "start": 7.09,
+   "dur": 5.26,
+   "ons": "SHIELD: GONE \u00b7 1 SOLAR PANEL: GONE",
+   "vis": "1973 NASA animation of Skylab, our highlight where the shield and one panel should be",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 164.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 5,
+   "start": 12.35,
+   "dur": 4.04,
+   "ons": "JAMMED",
+   "vis": "Close-up of the jammed solar array",
+   "kind": "photo",
+   "id": "sl2-001-120",
+   "tag": "NASA PHOTO \u00b7 SL2-001-120"
+  },
+  {
+   "n": 6,
+   "start": 16.39,
+   "dur": 3.58,
+   "ons": "BAKING IN THE SUN",
+   "vis": "The Sun, filmed from Skylab",
+   "kind": "film",
+   "file": "spacestation1.mp4",
+   "t": 776.0,
+   "avail": 5.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 SPACE STATION I, 1973"
+  },
+  {
+   "n": 7,
+   "start": 19.97,
+   "dur": 4.32,
+   "ons": "RISK: TOXIC GASES IN THE AIR",
+   "vis": "The empty workshop interior",
+   "kind": "photo",
+   "id": "S73-26776",
+   "tag": "NASA PHOTO \u00b7 S73-26776"
+  },
+  {
+   "n": 8,
+   "start": 24.29,
+   "dur": 2.15,
+   "ons": "ONE OPTION LEFT",
+   "vis": "Mission Control during the emergency",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 132.0,
+   "avail": 4.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 9,
+   "start": 26.44,
+   "dur": 3.2,
+   "ons": "3 MEN \u00b7 FIX IT BY HAND",
+   "vis": "The crew suiting up",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 420.0,
+   "avail": 4.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 10,
+   "start": 29.64,
+   "dur": 3.6,
+   "ons": "REPAIRS INVENTED WHILE THEY TRAINED",
+   "vis": "Technicians sewing the sunshade",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 260.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 11,
+   "start": 33.24,
+   "dur": 6.27,
+   "ons": "PETE CONRAD \u00b7 THE $500 BET (EP11)",
+   "vis": "Pete Conrad suited up on launch day",
+   "kind": "photo",
+   "id": "S73-25901",
+   "tag": "NASA PHOTO \u00b7 S73-25901"
+  },
+  {
+   "n": 12,
+   "start": 39.51,
+   "dur": 2.77,
+   "ons": "PAD 39B \u00b7 KENNEDY SPACE CENTER",
+   "vis": "The Saturn IB on Pad 39B during its countdown test",
+   "kind": "photo",
+   "id": "S73-25696",
+   "tag": "NASA PHOTO \u00b7 S73-25696"
+  },
+  {
+   "n": 13,
+   "start": 42.28,
+   "dur": 3.15,
+   "ons": "Title: WHAT IT WAS LIKE INSIDE SKYLAB 2",
+   "vis": "Saturn IB liftoff",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 476.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 14,
+   "start": 45.43,
+   "dur": 5.29,
+   "ons": "\u2014",
+   "vis": "4.8-second channel intro",
+   "kind": "card",
+   "card": [
+    "intro",
+    "CHANNEL INTRO",
+    "PLACEHOLDER UNTIL THE INTRO FILE IS BACK"
+   ],
+   "tag": ""
+  },
+  {
+   "n": 15,
+   "start": 50.72,
+   "dur": 4.8,
+   "ons": "MAY 14, 1973 \u00b7 MODIFIED SATURN V",
+   "vis": "The Skylab Saturn V on the pad",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 60.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 16,
+   "start": 55.52,
+   "dur": 4.45,
+   "ons": "SKYLAB LAUNCH",
+   "vis": "Skylab's liftoff",
+   "kind": "film",
+   "file": "spacestation1.mp4",
+   "t": 188.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 SPACE STATION I, 1973"
+  },
+  {
+   "n": 17,
+   "start": 59.97,
+   "dur": 1.68,
+   "ons": "UNCREWED",
+   "vis": "The Saturn V climbing away",
+   "kind": "film",
+   "file": "spacestation1.mp4",
+   "t": 220.0,
+   "avail": 4.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 SPACE STATION I, 1973"
+  },
+  {
+   "n": 18,
+   "start": 61.65,
+   "dur": 4.04,
+   "ons": "PLANNED LAUNCH: MAY 15",
+   "vis": "The crew at Launch Complex 39, May 4, 1973",
+   "kind": "photo",
+   "id": "S73-25902",
+   "tag": "NASA PHOTO \u00b7 S73-25902"
+  },
+  {
+   "n": 19,
+   "start": 65.69,
+   "dur": 4.84,
+   "ons": "10 DAYS",
+   "vis": "Engineers at Mission Control, our calendar card",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 196.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 20,
+   "start": 70.53,
+   "dur": 8.46,
+   "ons": "AIR FLUSHED WITH NITROGEN \u00d74",
+   "vis": "Mission Control consoles",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 220.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 21,
+   "start": 78.99,
+   "dur": 5.61,
+   "ons": "NATIONAL RECONNAISSANCE OFFICE \u00b7 KH-8 GAMBIT 3",
+   "vis": "Card: a spy satellite photographing the station (schematic)",
+   "kind": "card",
+   "card": [
+    "satellite",
+    "NATIONAL RECONNAISSANCE OFFICE",
+    "A KH-8 GAMBIT 3 SPY SATELLITE PHOTOGRAPHED THE DAMAGED STATION"
+   ],
+   "tag": "OUR GRAPHIC \u00b7 SCHEMATIC"
+  },
+  {
+   "n": 22,
+   "start": 84.6,
+   "dur": 2.79,
+   "ons": "PETE CONRAD \u00b7 42 \u00b7 COMMANDER",
+   "vis": "Conrad interviewed for NASA's film",
+   "kind": "film",
+   "file": "spacestation1.mp4",
+   "t": 156.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 SPACE STATION I, 1973"
+  },
+  {
+   "n": 23,
+   "start": 87.39,
+   "dur": 2.74,
+   "ons": "EP11 \u00b7 APOLLO 12, 1969",
+   "vis": "Conrad at Surveyor 3 on the Moon, 1969",
+   "kind": "photo",
+   "id": "AS12-48-7136",
+   "tag": "NASA PHOTO \u00b7 AS12-48-7136"
+  },
+  {
+   "n": 24,
+   "start": 90.13,
+   "dur": 3.65,
+   "ons": "4TH AND LAST SPACEFLIGHT",
+   "vis": "Conrad suited up, push-in",
+   "kind": "photo",
+   "id": "S73-25901",
+   "tag": "NASA PHOTO \u00b7 S73-25901"
+  },
+  {
+   "n": 25,
+   "start": 93.78,
+   "dur": 4.87,
+   "ons": "JOE KERWIN \u00b7 41 \u00b7 SCIENCE PILOT \u00b7 NAVY FLIGHT SURGEON",
+   "vis": "Kerwin interviewed for NASA's film",
+   "kind": "film",
+   "file": "spacestation1.mp4",
+   "t": 116.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 SPACE STATION I, 1973"
+  },
+  {
+   "n": 26,
+   "start": 98.65,
+   "dur": 4.93,
+   "ons": "A DOCTOR ON BOARD",
+   "vis": "A blood draw on board Skylab",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 772.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 27,
+   "start": 103.58,
+   "dur": 3.28,
+   "ons": "AMERICA'S FIRST DOCTOR IN SPACE",
+   "vis": "Kerwin suiting up on launch day",
+   "kind": "photo",
+   "id": "S73-25900",
+   "tag": "NASA PHOTO \u00b7 S73-25900"
+  },
+  {
+   "n": 28,
+   "start": 106.86,
+   "dur": 6.42,
+   "ons": "BORIS YEGOROV \u00b7 VOSKHOD 1 \u00b7 1964 (EP1)",
+   "vis": "Card: Episode 1 callback",
+   "kind": "card",
+   "card": [
+    "ep1",
+    "BORIS YEGOROV",
+    "VOSKHOD 1 \u00b7 OCTOBER 1964 \u00b7 THE FIRST DOCTOR IN SPACE \u00b7 EPISODE 1"
+   ],
+   "tag": "OUR GRAPHIC \u00b7 SCHEMATIC"
+  },
+  {
+   "n": 29,
+   "start": 113.28,
+   "dur": 5.73,
+   "ons": "PAUL WEITZ \u00b7 40 \u00b7 PILOT \u00b7 NAVY AVIATOR",
+   "vis": "Weitz interviewed for NASA's film",
+   "kind": "film",
+   "file": "spacestation1.mp4",
+   "t": 36.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 SPACE STATION I, 1973"
+  },
+  {
+   "n": 30,
+   "start": 119.01,
+   "dur": 3.33,
+   "ons": "ALL NAVY",
+   "vis": "The crew at Launch Complex 39",
+   "kind": "photo",
+   "id": "S73-25902",
+   "tag": "NASA PHOTO \u00b7 S73-25902"
+  },
+  {
+   "n": 31,
+   "start": 122.34,
+   "dur": 6.13,
+   "ons": "STATION LAUNCH: \"SKYLAB 1\" \u00b7 FIRST CREW: SKYLAB 2",
+   "vis": "The Skylab program emblem, our numbering",
+   "kind": "photo",
+   "id": "S73-23952",
+   "tag": "NASA PHOTO \u00b7 S73-23952"
+  },
+  {
+   "n": 32,
+   "start": 128.47,
+   "dur": 5.94,
+   "ons": "THE PATCH SAYS: SKYLAB I",
+   "vis": "The first crew's patch",
+   "kind": "photo",
+   "id": "S72-52630",
+   "tag": "NASA PHOTO \u00b7 S72-52630"
+  },
+  {
+   "n": 33,
+   "start": 134.41,
+   "dur": 4.22,
+   "ons": "1ST CREW \u00b7 2ND MISSION \u00b7 PATCH SAYS 1",
+   "vis": "Patch, push-in on the numeral",
+   "kind": "photo",
+   "id": "S72-52630",
+   "tag": "NASA PHOTO \u00b7 S72-52630"
+  },
+  {
+   "n": 34,
+   "start": 138.63,
+   "dur": 4.65,
+   "ons": "THE EASY PART",
+   "vis": "A NASA jet takes off",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 396.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 35,
+   "start": 143.28,
+   "dur": 2.2,
+   "ons": "MAY 25, 1973",
+   "vis": "The crew walks out to the van",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 452.0,
+   "avail": 4.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 36,
+   "start": 145.48,
+   "dur": 2.54,
+   "ons": "SATURN IB",
+   "vis": "Saturn IB liftoff",
+   "kind": "film",
+   "file": "spacestation1.mp4",
+   "t": 300.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 SPACE STATION I, 1973"
+  },
+  {
+   "n": 37,
+   "start": 148.02,
+   "dur": 4.18,
+   "ons": "FIRST SATURN IB LAUNCH IN ~5 YEARS",
+   "vis": "SA-206 lifts off from Pad 39B",
+   "kind": "photo",
+   "id": "7041152",
+   "tag": "NASA PHOTO \u00b7 7041152"
+  },
+  {
+   "n": 38,
+   "start": 152.2,
+   "dur": 6.42,
+   "ons": "Comment bubble: WOULD YOU HAVE VOLUNTEERED?",
+   "vis": "The Saturn IB climbing, our comment bubble",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 484.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 39,
+   "start": 158.62,
+   "dur": 4.59,
+   "ons": "#1 YOUR STATION WAS BROKEN BEFORE YOU GOT THERE",
+   "vis": "Card over the fly-around film",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 524.0,
+   "avail": 4.59,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 40,
+   "start": 163.21,
+   "dur": 6.81,
+   "ons": "FLY-AROUND \u00b7 MAY 25, 1973",
+   "vis": "The fly-around of the damaged station",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 524.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 41,
+   "start": 170.02,
+   "dur": 1.62,
+   "ons": "SHIELD: GONE",
+   "vis": "Skylab from the approaching command module",
+   "kind": "photo",
+   "id": "sl2-04-265",
+   "tag": "NASA PHOTO \u00b7 SL2-04-265"
+  },
+  {
+   "n": 42,
+   "start": 171.64,
+   "dur": 1.93,
+   "ons": "SOLAR PANEL: GONE",
+   "vis": "The station cluster from Skylab 2",
+   "kind": "photo",
+   "id": "S73-27182",
+   "tag": "NASA PHOTO \u00b7 S73-27182"
+  },
+  {
+   "n": 43,
+   "start": 173.57,
+   "dur": 5.23,
+   "ons": "PINNED DOWN \u00b7 SHORT OF POWER",
+   "vis": "The jammed array, push-in on the debris",
+   "kind": "photo",
+   "id": "sl2-001-120",
+   "tag": "NASA PHOTO \u00b7 SL2-001-120"
+  },
+  {
+   "n": 44,
+   "start": 178.8,
+   "dur": 4.87,
+   "ons": "FOOD + FILM AT RISK",
+   "vis": "The workshop interior on the first TV pictures",
+   "kind": "photo",
+   "id": "S73-26776",
+   "tag": "NASA PHOTO \u00b7 S73-26776"
+  },
+  {
+   "n": 45,
+   "start": 183.67,
+   "dur": 3.92,
+   "ons": "#2 YOU TRIED TO FIX IT WITH A HOOKED POLE",
+   "vis": "Card over the fly-around film",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 540.0,
+   "avail": 3.92,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 46,
+   "start": 187.59,
+   "dur": 5.82,
+   "ons": "LUNCH BREAK: SOFT-DOCKED",
+   "vis": "The station seen from the command module",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 548.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 47,
+   "start": 193.41,
+   "dur": 7.82,
+   "ons": "10-FOOT HOOKED POLE",
+   "vis": "Card: Weitz in the open hatch with the 10-foot pole (schematic)",
+   "kind": "card",
+   "card": [
+    "pole",
+    "10-FOOT HOOKED POLE",
+    "PAUL WEITZ, STANDING IN THE OPEN HATCH"
+   ],
+   "tag": "OUR GRAPHIC \u00b7 SCHEMATIC"
+  },
+  {
+   "n": 48,
+   "start": 201.23,
+   "dur": 2.56,
+   "ons": "KERWIN HOLDING HIS LEGS",
+   "vis": "(cont.), Kerwin holding his legs (schematic)",
+   "kind": "card",
+   "card": [
+    "pole2",
+    "KERWIN HOLDING HIS LEGS",
+    "JOE KERWIN, INSIDE THE COMMAND MODULE"
+   ],
+   "tag": "OUR GRAPHIC \u00b7 SCHEMATIC"
+  },
+  {
+   "n": 49,
+   "start": 203.79,
+   "dur": 6.79,
+   "ons": "THE REPAIR PLAN",
+   "vis": "The damaged station, our pole drawn on",
+   "kind": "photo",
+   "id": "sl2-04-248",
+   "tag": "NASA PHOTO \u00b7 SL2-04-248"
+  },
+  {
+   "n": 50,
+   "start": 210.58,
+   "dur": 2.08,
+   "ons": "40 MINUTES \u00b7 NO LUCK",
+   "vis": "Mission Control watching",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 620.0,
+   "avail": 4.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 51,
+   "start": 212.66,
+   "dur": 5.46,
+   "ons": "NITROGEN FUEL: A LOT USED",
+   "vis": "(cont.), our fuel gauge dropping",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 624.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 52,
+   "start": 218.12,
+   "dur": 2.98,
+   "ons": "#3 YOU COULDN'T EVEN DOCK",
+   "vis": "Card over the fly-around film",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 556.0,
+   "avail": 2.98,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 53,
+   "start": 221.1,
+   "dur": 6.78,
+   "ons": "CAPTURE LATCHES",
+   "vis": "Card: the docking probe and its capture latches (schematic)",
+   "kind": "card",
+   "card": [
+    "probe",
+    "CAPTURE LATCHES",
+    "THEY WERE SUPPOSED TO LOCK THE TWO SPACECRAFT TOGETHER"
+   ],
+   "tag": "OUR GRAPHIC \u00b7 SCHEMATIC"
+  },
+  {
+   "n": 54,
+   "start": 227.88,
+   "dur": 4.69,
+   "ons": "ATTEMPTS: 8 \u00b7 FAILED",
+   "vis": "Mission Control, our attempt counter 1\u21928",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 692.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 55,
+   "start": 232.57,
+   "dur": 5.51,
+   "ons": "SUITS ON \u00b7 PROBE PARTLY TAKEN APART",
+   "vis": "Mission Control",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 140.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 56,
+   "start": 238.08,
+   "dur": 1.94,
+   "ons": "DOCKED",
+   "vis": "Mission Control",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 700.0,
+   "avail": 4.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 57,
+   "start": 240.02,
+   "dur": 4.76,
+   "ons": "LAUNCH \u2192 DOCKED: 26 H 50 MIN",
+   "vis": "Mission Control, our clock",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 708.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 58,
+   "start": 244.78,
+   "dur": 4.36,
+   "ons": "#4 YOU PUT UP A PARASOL, FROM THE INSIDE",
+   "vis": "Card over the parasol deployment",
+   "kind": "photo",
+   "id": "S73-26773",
+   "tag": "NASA PHOTO \u00b7 S73-26773"
+  },
+  {
+   "n": 59,
+   "start": 249.14,
+   "dur": 3.7,
+   "ons": "COOL IT DOWN FIRST",
+   "vis": "Workshop interior, our thermometer",
+   "kind": "photo",
+   "id": "S73-26776",
+   "tag": "NASA PHOTO \u00b7 S73-26776"
+  },
+  {
+   "n": 60,
+   "start": 252.84,
+   "dur": 5.75,
+   "ons": "JACK KINZLER \u00b7 \"MR. FIX-IT\"",
+   "vis": "Jack Kinzler (right) in NASA's technical services shop, 1969",
+   "kind": "photo",
+   "id": "S69-38766",
+   "tag": "NASA PHOTO \u00b7 S69-38766"
+  },
+  {
+   "n": 61,
+   "start": 258.59,
+   "dur": 3.73,
+   "ons": "FOLDS UP LIKE AN UMBRELLA",
+   "vis": "The parasol unfolded for checkout",
+   "kind": "photo",
+   "id": "s73-26401",
+   "tag": "NASA PHOTO \u00b7 S73-26401"
+  },
+  {
+   "n": 62,
+   "start": 262.32,
+   "dur": 4.5,
+   "ons": "SCIENTIFIC AIRLOCK",
+   "vis": "One of the workshop's scientific airlocks",
+   "kind": "photo",
+   "id": "sl2-01-111",
+   "tag": "NASA PHOTO \u00b7 SL2-01-111"
+  },
+  {
+   "n": 63,
+   "start": 266.82,
+   "dur": 4.88,
+   "ons": "PUSHED OUT \u00b7 OPENED OUTSIDE",
+   "vis": "NASA illustration of the parasol deploying",
+   "kind": "photo",
+   "id": "0101902",
+   "tag": "NASA PHOTO \u00b7 0101902"
+  },
+  {
+   "n": 64,
+   "start": 271.7,
+   "dur": 4.45,
+   "ons": "TEMPERATURE: LIVABLE",
+   "vis": "Skylab with the parasol in place",
+   "kind": "photo",
+   "id": "7042380",
+   "tag": "NASA PHOTO \u00b7 7042380"
+  },
+  {
+   "n": 65,
+   "start": 276.15,
+   "dur": 3.88,
+   "ons": "NASA DISTINGUISHED SERVICE MEDAL",
+   "vis": "The parasol being built at JSC",
+   "kind": "photo",
+   "id": "S73-26380",
+   "tag": "NASA PHOTO \u00b7 S73-26380"
+  },
+  {
+   "n": 66,
+   "start": 280.03,
+   "dur": 5.45,
+   "ons": "THE WORLD'S MOST EXPENSIVE BEACH UMBRELLA",
+   "vis": "Overhead farewell view with the parasol",
+   "kind": "photo",
+   "id": "sl2-07-651",
+   "tag": "NASA PHOTO \u00b7 SL2-07-651"
+  },
+  {
+   "n": 67,
+   "start": 285.48,
+   "dur": 5.45,
+   "ons": "POWER: STILL SHORT",
+   "vis": "The 1973 animation of the station",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 180.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 68,
+   "start": 290.93,
+   "dur": 12.55,
+   "ons": "LIKE \u00b7 COMMENT \u00b7 SHARE \u00b7 SUBSCRIBE",
+   "vis": "Skylab over the Earth, our like/comment/share/subscribe animation",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 1012.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 69,
+   "start": 303.48,
+   "dur": 3.93,
+   "ons": "#5 YOU GOT FLUNG OFF THE STATION",
+   "vis": "Card over the spacewalk film",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 940.0,
+   "avail": 3.93,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 70,
+   "start": 307.41,
+   "dur": 5.98,
+   "ons": "THE NEXT 2 CREWS NEED THIS POWER",
+   "vis": "The solar telescope console",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 812.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 71,
+   "start": 313.39,
+   "dur": 5.24,
+   "ons": "JUNE 7, 1973 \u00b7 CONRAD + KERWIN",
+   "vis": "Conrad and Kerwin outside, seen from inside the workshop",
+   "kind": "photo",
+   "id": "sl2-100-799",
+   "tag": "NASA PHOTO \u00b7 SL2-100-799"
+  },
+  {
+   "n": 72,
+   "start": 318.63,
+   "dur": 8.32,
+   "ons": "WATER TANK \u00b7 MARSHALL SPACE FLIGHT CENTER",
+   "vis": "The Neutral Buoyancy Simulator rehearsal",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 924.0,
+   "avail": 10.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 73,
+   "start": 326.95,
+   "dur": 6.18,
+   "ons": "BOTH MEN THROWN OFF",
+   "vis": "The solar-wing spacewalk",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 948.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 74,
+   "start": 333.13,
+   "dur": 1.59,
+   "ons": "TETHERS HELD",
+   "vis": "Kerwin on the spacewalk",
+   "kind": "photo",
+   "id": "s73-27562",
+   "tag": "NASA PHOTO \u00b7 S73-27562"
+  },
+  {
+   "n": 75,
+   "start": 334.72,
+   "dur": 4.3,
+   "ons": "BACK TO WORK",
+   "vis": "(cont.) spacewalk film",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 968.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 76,
+   "start": 339.02,
+   "dur": 3.9,
+   "ons": "3 H 25 MIN",
+   "vis": "(cont.) spacewalk film",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 976.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 77,
+   "start": 342.92,
+   "dur": 5.99,
+   "ons": "SHEER BRUTE FORCE",
+   "vis": "Conrad interviewed for NASA's film",
+   "kind": "film",
+   "file": "spacestation1.mp4",
+   "t": 260.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 SPACE STATION I, 1973"
+  },
+  {
+   "n": 78,
+   "start": 348.91,
+   "dur": 3.97,
+   "ons": "#6 A SHOWER TOOK TWO AND A HALF HOURS",
+   "vis": "Card over the shower photo",
+   "kind": "photo",
+   "id": "7042918",
+   "tag": "NASA PHOTO \u00b7 7042918"
+  },
+  {
+   "n": 79,
+   "start": 352.88,
+   "dur": 4.47,
+   "ons": "PAUL WEITZ: FIRST TO USE IT",
+   "vis": "The shower unfolded for inspection (ground)",
+   "kind": "photo",
+   "id": "7028737",
+   "tag": "NASA PHOTO \u00b7 7028737"
+  },
+  {
+   "n": 80,
+   "start": 357.35,
+   "dur": 2.68,
+   "ons": "\u2248 6 PINTS (2.8 L)",
+   "vis": "The shower unfolded, our water counter",
+   "kind": "photo",
+   "id": "7028737",
+   "tag": "NASA PHOTO \u00b7 7028737"
+  },
+  {
+   "n": 81,
+   "start": 360.03,
+   "dur": 5.03,
+   "ons": "\u2248 2\u00bd HOURS",
+   "vis": "A Skylab shower in use (crewman not identified)",
+   "kind": "film",
+   "file": "spacestation1.mp4",
+   "t": 1122.0,
+   "avail": 13.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 SPACE STATION I, 1973"
+  },
+  {
+   "n": 82,
+   "start": 365.06,
+   "dur": 5.2,
+   "ons": "DRY \u00b7 VACUUM",
+   "vis": "(cont.)",
+   "kind": "film",
+   "file": "spacestation1.mp4",
+   "t": 1127.5,
+   "avail": 7.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 SPACE STATION I, 1973"
+  },
+  {
+   "n": 83,
+   "start": 370.26,
+   "dur": 6.25,
+   "ons": "Quote card: \"\u2026YOU COME OUT SMELLING GOOD\" \u2014 PAUL WEITZ",
+   "vis": "Conrad after a shower, June 1973",
+   "kind": "photo",
+   "id": "7042918",
+   "tag": "NASA PHOTO \u00b7 7042918"
+  },
+  {
+   "n": 84,
+   "start": 376.51,
+   "dur": 2.27,
+   "ons": "1 SHOWER A WEEK",
+   "vis": "The shower unfolded, our calendar",
+   "kind": "photo",
+   "id": "7028737",
+   "tag": "NASA PHOTO \u00b7 7028737"
+  },
+  {
+   "n": 85,
+   "start": 378.78,
+   "dur": 3.64,
+   "ons": "420 TOWELS",
+   "vis": "Conrad after a shower, our towel counter",
+   "kind": "photo",
+   "id": "7042918",
+   "tag": "NASA PHOTO \u00b7 7042918"
+  },
+  {
+   "n": 86,
+   "start": 382.42,
+   "dur": 3.81,
+   "ons": "#7 EVEN PUTTING ON YOUR SOCKS WAS A WORKOUT",
+   "vis": "Card over Skylab 2 in the wardroom",
+   "kind": "photo",
+   "id": "s73-27081",
+   "tag": "NASA PHOTO \u00b7 S73-27081"
+  },
+  {
+   "n": 87,
+   "start": 386.23,
+   "dur": 5.45,
+   "ons": "SOCKS \u00b7 SHOELACES \u00b7 STOMACH MUSCLES",
+   "vis": "The crew demonstrating weightlessness",
+   "kind": "photo",
+   "id": "S73-27262",
+   "tag": "NASA PHOTO \u00b7 S73-27262"
+  },
+  {
+   "n": 88,
+   "start": 391.68,
+   "dur": 5.18,
+   "ons": "STOOD UP TO EAT",
+   "vis": "Two Skylab 2 astronauts in the wardroom",
+   "kind": "photo",
+   "id": "s73-27081",
+   "tag": "NASA PHOTO \u00b7 S73-27081"
+  },
+  {
+   "n": 89,
+   "start": 396.86,
+   "dur": 5.07,
+   "ons": "BETTER THAN APOLLO \u00b7 BLAND \u00b7 REPETITIVE",
+   "vis": "A Skylab food tray",
+   "kind": "photo",
+   "id": "7026024",
+   "tag": "NASA PHOTO \u00b7 7026024"
+  },
+  {
+   "n": 90,
+   "start": 401.93,
+   "dur": 3.67,
+   "ons": "FLOATING FORKS",
+   "vis": "Orange juice in a beverage dispenser",
+   "kind": "photo",
+   "id": "S73-27078",
+   "tag": "NASA PHOTO \u00b7 S73-27078"
+  },
+  {
+   "n": 91,
+   "start": 405.6,
+   "dur": 4.09,
+   "ons": "FLATULENCE \u00b7 AGAIN (EP11)",
+   "vis": "The wardroom, our Ep11 callback card",
+   "kind": "photo",
+   "id": "s73-27081",
+   "tag": "NASA PHOTO \u00b7 S73-27081"
+  },
+  {
+   "n": 92,
+   "start": 409.69,
+   "dur": 9.17,
+   "ons": "TOILET: SMALL \u00b7 NOISY \u00b7 COMPLIMENTED",
+   "vis": "Inside the workshop (a tape recorder), our label",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 1028.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 93,
+   "start": 418.86,
+   "dur": 5.76,
+   "ons": "SKYLAB 3, 1973 \u00b7 TELEPRINTER",
+   "vis": "Teleprinter tape on Skylab 3",
+   "kind": "photo",
+   "id": "sl3-111-1514",
+   "tag": "NASA PHOTO \u00b7 SL3-111-1514"
+  },
+  {
+   "n": 94,
+   "start": 424.62,
+   "dur": 2.61,
+   "ons": "UP TO 15 M",
+   "vis": "Teleprinter tape, our length ruler",
+   "kind": "photo",
+   "id": "sl3-111-1514",
+   "tag": "NASA PHOTO \u00b7 SL3-111-1514"
+  },
+  {
+   "n": 95,
+   "start": 427.23,
+   "dur": 2.19,
+   "ons": "\u2248 50 FEET OF HOMEWORK",
+   "vis": "(cont.)",
+   "kind": "photo",
+   "id": "sl3-111-1514",
+   "tag": "NASA PHOTO \u00b7 SL3-111-1514"
+  },
+  {
+   "n": 96,
+   "start": 429.42,
+   "dur": 5.43,
+   "ons": "6 A.M. \u2192 10 P.M.",
+   "vis": "Conrad on the exercise bike",
+   "kind": "photo",
+   "id": "8888758",
+   "tag": "NASA PHOTO \u00b7 8888758"
+  },
+  {
+   "n": 97,
+   "start": 434.85,
+   "dur": 4.35,
+   "ons": "SLEEPING BAG \u00b7 OWN COMPARTMENT",
+   "vis": "Kerwin in his sleep restraint",
+   "kind": "photo",
+   "id": "sl2-x3-205",
+   "tag": "NASA PHOTO \u00b7 SL2-X3-205"
+  },
+  {
+   "n": 98,
+   "start": 439.2,
+   "dur": 2.04,
+   "ons": "LOOKING AFTER EACH OTHER",
+   "vis": "Weitz helps Kerwin with a blood pressure cuff",
+   "kind": "photo",
+   "id": "7042747",
+   "tag": "NASA PHOTO \u00b7 7042747"
+  },
+  {
+   "n": 99,
+   "start": 441.24,
+   "dur": 4.48,
+   "ons": "KERWIN \u2192 CONRAD: DENTAL EXAM \u00b7 CONRAD \u2192 WEITZ: HAIRCUT",
+   "vis": "Card over Skylab 2 interior film",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 716.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 100,
+   "start": 445.72,
+   "dur": 2.7,
+   "ons": "SCIENCE",
+   "vis": "The solar telescope console",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 812.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 101,
+   "start": 448.42,
+   "dur": 4.5,
+   "ons": "\u2248 29,000 FRAMES OF THE SUN",
+   "vis": "The Sun through the solar telescope",
+   "kind": "film",
+   "file": "spacestation1.mp4",
+   "t": 776.3,
+   "avail": 4.8,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 SPACE STATION I, 1973"
+  },
+  {
+   "n": 102,
+   "start": 452.92,
+   "dur": 3.42,
+   "ons": "TRACKED: 2 MIN OF A LARGE FLARE",
+   "vis": "Solar activity filmed from Skylab (not necessarily this flare)",
+   "kind": "film",
+   "file": "spacestation1.mp4",
+   "t": 788.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 SPACE STATION I, 1973"
+  },
+  {
+   "n": 103,
+   "start": 456.34,
+   "dur": 6.28,
+   "ons": "LAPS AROUND THE WATER TANK",
+   "vis": "Running laps in the workshop",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 1112.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 104,
+   "start": 462.62,
+   "dur": 5.44,
+   "ons": "DARTS \u00b7 36 BOOKS \u00b7 MUSIC TAPES",
+   "vis": "Weitz checks the off-duty equipment, January 1973",
+   "kind": "photo",
+   "id": "S73-17859",
+   "tag": "NASA PHOTO \u00b7 S73-17859"
+  },
+  {
+   "n": 105,
+   "start": 468.06,
+   "dur": 4.5,
+   "ons": "THE VIEW",
+   "vis": "The Earth from Skylab",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 844.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 106,
+   "start": 472.56,
+   "dur": 3.19,
+   "ons": "#8 YOU CAME HOME WITH A RECORD",
+   "vis": "Card over the parachutes",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 1236.0,
+   "avail": 3.19,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 107,
+   "start": 475.75,
+   "dur": 4.0,
+   "ons": "JUNE 22, 1973 \u00b7 PACIFIC",
+   "vis": "Parachutes and splashdown",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 1236.0,
+   "avail": 16.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 108,
+   "start": 479.75,
+   "dur": 3.52,
+   "ons": "USS TICONDEROGA",
+   "vis": "The command module and USS Ticonderoga",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 1268.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 109,
+   "start": 483.27,
+   "dur": 2.53,
+   "ons": "28 DAYS",
+   "vis": "The crew arrives on the ship's deck",
+   "kind": "photo",
+   "id": "S73-29141",
+   "tag": "NASA PHOTO \u00b7 S73-29141"
+  },
+  {
+   "n": 110,
+   "start": 485.8,
+   "dur": 4.89,
+   "ons": "2\u00d7 THE US RECORD \u00b7 LONGEST EVER",
+   "vis": "USS Ticonderoga, our record bars",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 1292.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 111,
+   "start": 490.69,
+   "dur": 4.0,
+   "ons": "CONRAD: MOST TIME IN SPACE",
+   "vis": "The crew on deck",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 1300.0,
+   "avail": 6.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 112,
+   "start": 494.69,
+   "dur": 4.67,
+   "ons": "FIRST STATION CREW HOME SAFELY",
+   "vis": "Ceremony on the deck",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 1308.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 113,
+   "start": 499.36,
+   "dur": 4.69,
+   "ons": "SOYUZ 11 \u00b7 JUNE 1971",
+   "vis": "Card: Soyuz 11 memorial",
+   "kind": "card",
+   "card": [
+    "memorial",
+    "SOYUZ 11 \u00b7 JUNE 1971",
+    "DOBROVOLSKY \u00b7 VOLKOV \u00b7 PATSAYEV \u00b7 THE FIRST CREW OF A SPACE STATION, LOST ON THE WAY HOME"
+   ],
+   "tag": "OUR GRAPHIC \u00b7 SCHEMATIC"
+  },
+  {
+   "n": 114,
+   "start": 504.05,
+   "dur": 8.75,
+   "ons": "Comment bubble: SPACEWALK OR SHOWER?",
+   "vis": "Ceremony on deck, our comment bubble",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 1316.0,
+   "avail": 8.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973"
+  },
+  {
+   "n": 115,
+   "start": 512.8,
+   "dur": 3.78,
+   "ons": "A WORKING STATION",
+   "vis": "Farewell view of the repaired station",
+   "kind": "photo",
+   "id": "sl2-07-667",
+   "tag": "NASA PHOTO \u00b7 SL2-07-667"
+  },
+  {
+   "n": 116,
+   "start": 516.58,
+   "dur": 7.91,
+   "ons": "3 CREWS \u00b7 171 DAYS",
+   "vis": "Skylab photographed by the Skylab 3 crew",
+   "kind": "photo",
+   "id": "7045828",
+   "tag": "NASA PHOTO \u00b7 7045828"
+  },
+  {
+   "n": 117,
+   "start": 524.49,
+   "dur": 8.36,
+   "ons": "RETIRED 1973 \u00b7 McDONNELL DOUGLAS",
+   "vis": "Conrad interviewed for NASA's film",
+   "kind": "film",
+   "file": "spacestation1.mp4",
+   "t": 160.0,
+   "avail": 9.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 SPACE STATION I, 1973"
+  },
+  {
+   "n": 118,
+   "start": 532.85,
+   "dur": 7.23,
+   "ons": "CONGRESSIONAL SPACE MEDAL OF HONOR \u00b7 1978",
+   "vis": "The crew on the recovery ship, our medal card",
+   "kind": "photo",
+   "id": "S73-29141",
+   "tag": "NASA PHOTO \u00b7 S73-29141"
+  },
+  {
+   "n": 119,
+   "start": 540.08,
+   "dur": 3.59,
+   "ons": "PETE CONRAD \u00b7 1930\u20131999",
+   "vis": "Conrad suited up, 1973",
+   "kind": "photo",
+   "id": "S73-25901",
+   "tag": "NASA PHOTO \u00b7 S73-25901"
+  },
+  {
+   "n": 120,
+   "start": 543.67,
+   "dur": 4.71,
+   "ons": "SPACE AND LIFE SCIENCES \u00b7 JOHNSON SPACE CENTER",
+   "vis": "Kerwin's NASA portrait, 1971",
+   "kind": "photo",
+   "id": "S71-52264",
+   "tag": "NASA PHOTO \u00b7 S71-52264"
+  },
+  {
+   "n": 121,
+   "start": 548.38,
+   "dur": 6.22,
+   "ons": "SAFER \u00b7 CO-INVENTED BY KERWIN",
+   "vis": "SAFER test flight on STS-64, 1994",
+   "kind": "photo",
+   "id": "9412846",
+   "tag": "NASA PHOTO \u00b7 9412846"
+  },
+  {
+   "n": 122,
+   "start": 554.6,
+   "dur": 5.53,
+   "ons": "THAT SEEMS FAIR",
+   "vis": "Kerwin on the 1973 spacewalk",
+   "kind": "photo",
+   "id": "s73-27562",
+   "tag": "NASA PHOTO \u00b7 S73-27562"
+  },
+  {
+   "n": 123,
+   "start": 560.13,
+   "dur": 7.82,
+   "ons": "STS-6 \u00b7 CHALLENGER'S FIRST FLIGHT \u00b7 1983",
+   "vis": "STS-6 liftoff",
+   "kind": "photo",
+   "id": "83pc0147",
+   "tag": "NASA PHOTO \u00b7 83PC0147"
+  },
+  {
+   "n": 124,
+   "start": 567.95,
+   "dur": 4.33,
+   "ons": "PAUL WEITZ \u00b7 1932\u20132017",
+   "vis": "Weitz on board Challenger, STS-6",
+   "kind": "photo",
+   "id": "s06-06-456",
+   "tag": "NASA PHOTO \u00b7 S06-06-456"
+  },
+  {
+   "n": 125,
+   "start": 572.28,
+   "dur": 1.96,
+   "ons": "SKYLAB",
+   "vis": "Skylab over the Earth",
+   "kind": "film",
+   "file": "spacestation1.mp4",
+   "t": 1428.0,
+   "avail": 4.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 SPACE STATION I, 1973"
+  },
+  {
+   "n": 126,
+   "start": 574.24,
+   "dur": 5.06,
+   "ons": "JULY 11, 1979 \u00b7 SKYLAB FALLS BACK TO EARTH",
+   "vis": "Card: debris streaks (our drawing)",
+   "kind": "card",
+   "card": [
+    "reentry",
+    "JULY 11, 1979",
+    "SKYLAB FALLS BACK TO EARTH"
+   ],
+   "tag": "OUR GRAPHIC \u00b7 SCHEMATIC"
+  },
+  {
+   "n": 127,
+   "start": 579.3,
+   "dur": 4.37,
+   "ons": "\"SKYLAB REPELLENT\" \u00b7 MONEY-BACK GUARANTEE",
+   "vis": "Card: a spray can (our drawing)",
+   "kind": "card",
+   "card": [
+    "spray",
+    "\"SKYLAB REPELLENT\"",
+    "MONEY-BACK GUARANTEE \u00b7 1979"
+   ],
+   "tag": "OUR GRAPHIC \u00b7 SCHEMATIC"
+  },
+  {
+   "n": 128,
+   "start": 583.67,
+   "dur": 6.21,
+   "ons": "$10,000 FOR THE FIRST PIECE",
+   "vis": "Card: prize notice (no real masthead)",
+   "kind": "card",
+   "card": [
+    "prize",
+    "FIRST PIECE WINS",
+    "A SAN FRANCISCO NEWSPAPER'S PRIZE, 1979 \u00b7 DELIVERED TO ITS OFFICES"
+   ],
+   "tag": "OUR GRAPHIC \u00b7 SCHEMATIC"
+  },
+  {
+   "n": 129,
+   "start": 589.88,
+   "dur": 4.26,
+   "ons": "TARGET: 810 MI SSE OF CAPE TOWN",
+   "vis": "Map: the aim point south-southeast of Cape Town",
+   "kind": "card",
+   "card": [
+    "map0",
+    "TARGET",
+    "THE OCEAN, 810 MILES SOUTH-SOUTHEAST OF CAPE TOWN"
+   ],
+   "tag": "OUR GRAPHIC \u00b7 SCHEMATIC"
+  },
+  {
+   "n": 130,
+   "start": 594.14,
+   "dur": 6.22,
+   "ons": "4% ERROR \u2192 WESTERN AUSTRALIA",
+   "vis": "Map: the track moves to Western Australia",
+   "kind": "card",
+   "card": [
+    "map1",
+    "4% ERROR",
+    "THE DEBRIS CAME DOWN ON WESTERN AUSTRALIA, EAST OF PERTH"
+   ],
+   "tag": "OUR GRAPHIC \u00b7 SCHEMATIC"
+  },
+  {
+   "n": 131,
+   "start": 600.36,
+   "dur": 4.79,
+   "ons": "BROKE UP 10 MILES UP",
+   "vis": "Map: break-up altitude",
+   "kind": "card",
+   "card": [
+    "map2",
+    "10 MILES UP",
+    "WHERE THE STATION BROKE UP: MUCH LOWER THAN EXPECTED"
+   ],
+   "tag": "OUR GRAPHIC \u00b7 SCHEMATIC"
+  },
+  {
+   "n": 132,
+   "start": 605.15,
+   "dur": 2.19,
+   "ons": "NOBODY HURT",
+   "vis": "(cont.)",
+   "kind": "card",
+   "card": [
+    "map3",
+    "NOBODY HURT",
+    ""
+   ],
+   "tag": "OUR GRAPHIC \u00b7 SCHEMATIC"
+  },
+  {
+   "n": 133,
+   "start": 607.34,
+   "dur": 6.14,
+   "ons": "LITTERING FINE: A$400",
+   "vis": "Card: littering notice (generic)",
+   "kind": "card",
+   "card": [
+    "fine",
+    "LITTERING FINE: A$400",
+    "SHIRE OF ESPERANCE, WESTERN AUSTRALIA, 1979"
+   ],
+   "tag": "OUR GRAPHIC \u00b7 SCHEMATIC"
+  },
+  {
+   "n": 134,
+   "start": 613.48,
+   "dur": 6.63,
+   "ons": "PAID \u00b7 2009",
+   "vis": "(cont.), our PAID stamp",
+   "kind": "card",
+   "card": [
+    "paid",
+    "PAID \u00b7 2009",
+    "RAISED BY A RADIO HOST'S LISTENERS"
+   ],
+   "tag": "OUR GRAPHIC \u00b7 SCHEMATIC"
+  },
+  {
+   "n": 135,
+   "start": 620.11,
+   "dur": 13.08,
+   "ons": "Recap list",
+   "vis": "Recap montage: fly-around, pole card, docking probe, parasol, spacewalk, fine card",
+   "kind": "recap",
+   "parts": [
+    {
+     "k": "photo",
+     "id": "sl2-04-248",
+     "txt": "A SHIELD TORN OFF"
+    },
+    {
+     "k": "card",
+     "card": [
+      "pole",
+      "",
+      ""
+     ],
+     "txt": "A MAN WITH A POLE"
+    },
+    {
+     "k": "card",
+     "card": [
+      "probe",
+      "",
+      ""
+     ],
+     "txt": "8 FAILED DOCKINGS"
+    },
+    {
+     "k": "photo",
+     "id": "7042380",
+     "txt": "A BEACH UMBRELLA"
+    },
+    {
+     "k": "film",
+     "file": "first40days.mp4",
+     "t": 948.0,
+     "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973",
+     "txt": "2 ASTRONAUTS THROWN OFF"
+    },
+    {
+     "k": "card",
+     "card": [
+      "fine",
+      "",
+      ""
+     ],
+     "txt": "AN A$400 FINE FOR LITTERING"
+    }
+   ]
+  },
+  {
+   "n": 136,
+   "start": 633.19,
+   "dur": 3.44,
+   "ons": "NEXT: GEMINI 8 \u00b7 MARCH 1966",
+   "vis": "Armstrong and Scott leave the transfer van",
+   "kind": "photo",
+   "id": "104-KSC-66C-1867",
+   "tag": "NASA PHOTO \u00b7 104-KSC-66C-1867"
+  },
+  {
+   "n": 137,
+   "start": 636.63,
+   "dur": 7.25,
+   "ons": "THE FIRST DOCKING IN ORBIT, EVER",
+   "vis": "The Agena target seen from Gemini 8",
+   "kind": "photo",
+   "id": "S66-25781",
+   "tag": "NASA PHOTO \u00b7 S66-25781"
+  },
+  {
+   "n": 138,
+   "start": 643.88,
+   "dur": 3.14,
+   "ons": "EFFECT ADDED \u00b7 THEN IT STARTS TO SPIN",
+   "vis": "(cont.), our slow spin",
+   "kind": "photo",
+   "id": "S66-25781",
+   "tag": "NASA PHOTO \u00b7 S66-25781",
+   "spin": true
+  },
+  {
+   "n": 139,
+   "start": 647.02,
+   "dur": 15.32,
+   "ons": "End screen",
+   "vis": "Skylab over the Earth, end screen",
+   "kind": "film",
+   "file": "first40days.mp4",
+   "t": 1332.0,
+   "avail": 16.0,
+   "tag": "NASA FILM \u00b7 SKYLAB \u2013 THE FIRST 40 DAYS, 1973",
+   "endscreen": true
+  }
+ ],
+ "total": 662.34,
+ "cut": 45.43
+}

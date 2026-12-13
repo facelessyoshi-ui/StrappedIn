@@ -1,0 +1,12 @@
+Ep12 versions
+v1_dec7/  - snapshot of the project as rendered on Dec 7 ("(DRAFT, intro to come).mp4"): v3 narration, timing, edit list, segments, mix, shot list.
+DRAFT v2 (Dec 9) - working project in ../render, ../script, ../shotlist, narration /home/user/voiceover/ep12/v4:
+  11 revised lines re-recorded with Fish s3-pro (Ethan) and spliced into the v3 takes (splice.py, splice_log.json);
+  each part's length kept exactly; music bed unchanged; output "(DRAFT v2, intro to come).mp4" + "Ep12 - subtitles (English) - DRAFT v2.srt".
+v2_dec9/  - snapshot of the files DRAFT v3 changed (shot list, edit list, overlays, shots 25/60/137, final12.py, script part 6).
+DRAFT v3 (Dec 9) - "(DRAFT v3, intro to come).mp4", "Ep12 - subtitles (English) - DRAFT v3.srt", "Ep12 - script v3.txt":
+  labels on shots 25, 60, 137 match the narration; subtitles rebuilt (two-line cues, phrase-aware breaks, one number style);
+  medal comma removed from the script; sound identical to DRAFT v2.
+Dec 12 - "Ep12 - subtitles (English) - DRAFT v3.srt" retimed (same text): a fast sentence may show up to 0.4 s early and a fast cue stays up into the pause after it, so no cue runs over 20 characters a second. The Dec 9 file is kept in v2_dec9/.
+FINAL (Dec 12) - "Strapped In - Ep12 - Skylab 2 (1080p).mp4" + "Ep12 - subtitles (English) - final.srt": DRAFT v3 with the new channel intro in the 0:45.43 slot.
+  Intro asset: intro/"Strapped In - channel intro (4.8 s).mp4" (made by intro/intro.js frames + NASA Space Station I 23:57.85-24:01.45 slowed to 0.75 + synthesized sound intro_sfx.wav). Reuse it for later episodes: render/make_final.sh "<intro file>" 0

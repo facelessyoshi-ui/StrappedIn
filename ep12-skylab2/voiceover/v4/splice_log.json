@@ -1,0 +1,102 @@
+{
+ "p1_toxic": {
+  "part": 1,
+  "old_span": [
+   19.97,
+   24.04
+  ],
+  "old_len": 4.07,
+  "new_len": 4.274,
+  "gain_db": -0.58
+ },
+ "p2_kerwin": {
+  "part": 2,
+  "old_span": [
+   43.55,
+   48.17
+  ],
+  "old_len": 4.62,
+  "new_len": 4.345,
+  "gain_db": 0.66
+ },
+ "p2_easy": {
+  "part": 2,
+  "old_span": [
+   88.94,
+   91.38
+  ],
+  "old_len": 2.44,
+  "new_len": 3.648,
+  "gain_db": -1.46
+ },
+ "p3_pole": {
+  "part": 3,
+  "old_span": [
+   34.87,
+   41.92
+  ],
+  "old_len": 7.05,
+  "new_len": 7.203,
+  "gain_db": 0.61
+ },
+ "p5_power": {
+  "part": 5,
+  "old_span": [
+   3.91,
+   9.11
+  ],
+  "old_len": 5.2,
+  "new_len": 5.731,
+  "gain_db": -0.35
+ },
+ "p5_rehearse": {
+  "part": 5,
+  "old_span": [
+   14.58,
+   18.77
+  ],
+  "old_len": 4.19,
+  "new_len": 7.751,
+  "gain_db": -0.13
+ },
+ "p5_stood": {
+  "part": 5,
+  "old_span": [
+   87.17,
+   89.98
+  ],
+  "old_len": 2.81,
+  "new_len": 3.213,
+  "gain_db": -0.35
+ },
+ "p5_toilet": {
+  "part": 5,
+  "old_span": [
+   99.6,
+   105.72
+  ],
+  "old_len": 6.12,
+  "new_len": 6.284,
+  "gain_db": 0.62
+ },
+ "p5_exercise": {
+  "part": 5,
+  "old_span": [
+   123.63,
+   129.45
+  ],
+  "old_len": 5.82,
+  "new_len": 5.141,
+  "gain_db": -0.05
+ },
+ "p6_docking": {
+  "part": 6,
+  "old_span": [
+   123.89,
+   130.58
+  ],
+  "old_len": 6.69,
+  "new_len": 6.849,
+  "gain_db": -0.22
+ }
+}
