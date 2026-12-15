@@ -27,3 +27,13 @@ Backup of the Strapped In channel's episode files ("What It Was Like Inside …"
 - **Superseded drafts** of the episode video.
 
 The scripts use absolute paths from the production machine (`/home/user/skylab2_video/…`). Adjust them to rebuild elsewhere.
+
+## Channel plans (`channel-plans/`)
+
+| File | What it is |
+| --- | --- |
+| `Strapped In - Channel Strategy and 90-Day Plan (Dec 2026) v4.pdf` | Current strategy report: channel audit, competitor comparison, positioning, 90-day plan and the §10 plan to compete and reach broader audiences (NexLev data, Dec 15, 2026) |
+| `Strapped In — Channel Brief.pdf`, `Strapped In — Launch Checklist.pdf` | Exports of the two channel docs as of Dec 14, 2026 |
+| `previous-versions/` | Strategy report v1–v3 (what changed is listed in v4's Appendix A) |
+| `source/` | HTML source, chart and build scripts, and the data notes for the strategy report |
+
